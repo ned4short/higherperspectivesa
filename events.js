@@ -1,6 +1,6 @@
 // The Google Form behind three buttons: "Partner, support or share an idea" on the home page,
 // "Take our quick survey" on 2027 Events, and "Talk to us about partnering" on Partners.
-const FORM = "https://docs.google.com/forms/d/e/1FAIpQLScaKstRsEojZaVSwrL4OvDTF9uIaErO7fSFjHo-qmYJVyl4wg/viewform";
+const FORM = "https://forms.gle/vY54sa7TfGRakpic9";
 
 // THE ONE FILE TO EDIT WHEN AN EVENT CHANGES.
 // The home page, the calendar and every RSVP button read from this list.
