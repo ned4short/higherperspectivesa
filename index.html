@@ -18,11 +18,14 @@ main{width:100%;background:linear-gradient(to bottom,
   #002541 8.65% 92.3%,#ff6320 92.3% 94.8%,#f1b200 94.8% 95.95%,#00213d 95.95%)}
 img{display:block;-webkit-mask-image:linear-gradient(to right,transparent,#000 3.5%,#000 96.5%,transparent);mask-image:linear-gradient(to right,transparent,#000 3.5%,#000 96.5%,transparent);margin:0 auto;width:auto;height:auto;max-width:100%;
   width:min(100vw,calc(100vh*486/864));width:min(100vw,calc(100svh*486/864))}
+a{display:block}
+a::after{content:"";position:fixed;inset:0} /* the whole screen is clickable */
+a:focus-visible{outline:3px solid #f1b200;outline-offset:-6px}
 </style>
 </head>
 <body>
 <main>
-<h1 style="margin:0"><img src="higher-perspectives.png" width="486" height="864" alt="Higher Perspectives San Antonio. Tall People. New Places. Every Month. Est. 2026"></h1>
+<h1 style="margin:0"><a href="https://higherperspectivesa.square.site/"><img src="higher-perspectives.png" width="486" height="864" alt="Higher Perspectives San Antonio. Tall People. New Places. Every Month. Est. 2026. Visit our website."></a></h1>
 </main>
 </body>
 </html>
